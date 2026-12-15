@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#172d29">
+<meta name="description" content="Tu espacio de entrenamiento, movimiento y comparsa.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<title>Move & Dance</title>
+<style>
+:root{--forest:#172d29;--green:#c4f078;--ink:#1e2925;--muted:#718078;--paper:#f5f7f3;--line:#e5eae4;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+button{font:inherit;cursor:pointer}.app{max-width:520px;min-height:100vh;margin:auto;background:#fff;padding-bottom:88px;box-shadow:0 0 40px #14231b0d}
+.hero{background:var(--forest);color:#fff;padding:22px 20px 24px;border-radius:0 0 26px 26px}
+.top{display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:10px;font-weight:850;letter-spacing:.08em;font-size:13px}.logo{width:36px;height:36px;border-radius:12px;background:var(--green);color:var(--forest);display:grid;place-items:center;font-size:20px;font-weight:900}
+.kicker{font-size:11px;letter-spacing:.13em;color:#c6d4cc;margin-top:24px;text-transform:uppercase}.hero h1{font-size:32px;line-height:1.08;margin:8px 0}.hero h1 span{color:var(--green)}.sub{color:#c9d5ce;font-size:13px}.hero-stats{display:flex;gap:28px;margin-top:22px}.stat strong{display:block;font-size:23px}.stat small{color:#c9d5ce;font-size:11px}
+main{padding:20px}.section-head{display:flex;align-items:center;justify-content:space-between;margin:4px 0 13px}.section-head h2{font-size:17px;margin:0}.muted{color:var(--muted);font-size:12px}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}.day{border:0;background:#f1f4ef;border-radius:13px;padding:10px 2px;color:#627067;font-size:11px}.day b{display:block;font-size:14px;margin-bottom:7px;color:var(--ink)}.day.active{background:var(--forest);color:#fff}.day.active b{color:var(--green)}.day .dot{display:block;width:5px;height:5px;border-radius:50%;background:#9acb66;margin:6px auto 0}
+.feature{background:#f2f6ed;border:1px solid #e6eddf;border-radius:19px;padding:16px;margin:18px 0}.feature .tag{font-size:10px;letter-spacing:.1em;color:#627b54;font-weight:800}.feature h3{margin:7px 0 4px;font-size:20px}.feature p{margin:0;color:#647168;font-size:12px;line-height:1.5}
+.exercise{border:1px solid var(--line);border-radius:17px;padding:10px;display:flex;gap:12px;align-items:center;margin:10px 0}.exercise img{width:88px;height:82px;object-fit:cover;border-radius:12px;background:#e8eee6}.exercise-info{flex:1;min-width:0}.exercise-info h3{font-size:14px;margin:0 0 5px}.exercise-info p{font-size:11px;color:var(--muted);margin:0 0 8px}.pill{display:inline-block;border-radius:20px;background:#eff4e9;color:#4d6941;padding:5px 8px;font-size:10px;font-weight:700}.check{width:30px;height:30px;border:1px solid #d6dfd5;border-radius:50%;background:#fff;color:#4d6941;font-weight:800}.check.done{background:var(--green);border-color:var(--green)}
+.panel{background:var(--forest);color:#fff;border-radius:19px;padding:17px;margin-top:18px}.panel h3{margin:0 0 5px;font-size:16px}.panel p{margin:0;color:#cad7cf;font-size:12px}.timer{font-size:34px;font-weight:800;text-align:center;letter-spacing:.04em;margin:12px}.actions{display:flex;gap:8px;justify-content:center}.btn{border:0;border-radius:12px;padding:11px 16px;font-weight:750;font-size:12px}.primary{background:var(--green);color:var(--forest)}.secondary{background:#ffffff18;color:#fff;border:1px solid #ffffff35}
+.progress{height:9px;background:#e9eee8;border-radius:20px;overflow:hidden;margin:10px 0}.progress span{height:100%;display:block;background:#85b95d;width:0;transition:width .2s}.bottom{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(520px,100%);display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border-top:1px solid var(--line);padding:10px 8px calc(10px + env(safe-area-inset-bottom));z-index:5}.nav{border:0;background:none;color:#849087;font-size:10px;padding:5px}.nav span{display:block;font-size:19px;margin-bottom:3px}.nav.active{color:#355d43;font-weight:800}
+.hidden{display:none!important}.empty{text-align:center;padding:25px 12px;color:var(--muted);font-size:13px}.toast{position:fixed;bottom:88px;left:50%;transform:translateX(-50%);background:#243c32;color:#fff;padding:10px 15px;border-radius:30px;font-size:12px;opacity:0;transition:.2s;pointer-events:none}.toast.show{opacity:1}
+@media(min-width:600px){body{padding:20px 0}.app{border-radius:25px;overflow:hidden;min-height:calc(100vh - 40px)}.bottom{bottom:20px;border-radius:0 0 25px 25px}}
+</style>
+</head>
+<body>
+<div class="app">
+<header class="hero">
+ <div class="top"><div class="brand"><div class="logo">✳</div> MOVE & DANCE</div><span aria-label="Perfil">♡</span></div>
+ <div class="kicker">Tu espacio de movimiento</div>
+ <h1>Tu movimiento.<br><span>Tu ritmo.</span></h1>
+ <div class="sub">Entrená a tu ritmo y disfrutá cada progreso.</div>
+ <div class="hero-stats"><div class="stat"><strong id="count">0</strong><small>ejercicios completados</small></div><div class="stat"><strong>5</strong><small>noches de comparsa</small></div></div>
+</header>
+<main>
+<section id="home">
+ <div class="section-head"><h2>Tu semana</h2><span class="muted">Plan semanal</span></div>
+ <div class="days" id="days"></div>
+ <div class="feature"><div class="tag">ENTRENAMIENTO DEL DÍA</div><h3 id="dayTitle">Piernas y glúteos</h3><p id="dayDesc">Una sesión breve y controlada para acompañar tus ensayos.</p></div>
+ <div class="section-head"><h2>Tu rutina</h2><span class="muted" id="exerciseCount"></span></div>
+ <div id="exerciseList"></div>
+ <div class="panel"><h3>Temporizador de descanso</h3><p>Tomate una pausa entre series. Ajustá el tiempo a cómo te sentís.</p><div class="timer" id="timer">00:30</div><div class="actions"><button class="btn primary" id="timerStart">Iniciar</button><button class="btn secondary" id="timerReset">Reiniciar</button></div></div>
+ <div style="margin-top:22px"><div class="section-head"><h2>Tu progreso</h2><span class="muted" id="progressLabel">0%</span></div><div class="progress"><span id="progressBar"></span></div><div class="muted">Marcá cada ejercicio cuando lo termines. Podés cambiar de día cuando quieras.</div></div>
+</section>
+<section id="routines" class="hidden"><div class="section-head"><h2>Biblioteca de rutinas</h2></div><p class="muted">Elegí un día en el calendario para ver sus ejercicios y referencias visuales.</p><div id="routineCards"></div></section>
+<section id="progress" class="hidden"><div class="section-head"><h2>Tu progreso</h2></div><div class="feature"><div class="tag">CONSTANCIA</div><h3 id="progressBig">0 ejercicios</h3><p>Este contador se guarda en este dispositivo.</p></div><div class="progress"><span id="progressBar2"></span></div><p class="muted">El progreso no se trata de hacer más cada día: descansar también cuenta.</p></section>
+<section id="profile" class="hidden"><div class="section-head"><h2>Mi espacio</h2></div><div class="feature"><div class="tag">MOVE & DANCE</div><h3>Fuerza · Resistencia · Comparsa</h3><p>Una planificación flexible para moverte con energía. Si estás cansada después del ensayo, elegí descanso o movilidad suave.</p></div><h3 style="font-size:15px">Recordatorios importantes</h3><p class="muted">• Tomá agua durante el día y los ensayos.<br>• Comé regularmente y suficiente para tener energía.<br>• Detenete si sentís mareos, dolor o agotamiento inusual.<br>• No necesitás entrenar intensamente todos los días.</p></section>
+</main>
+<nav class="bottom"><button class="nav active" data-tab="home"><span>⌂</span>Inicio</button><button class="nav" data-tab="routines"><span>▦</span>Rutinas</button><button class="nav" data-tab="progress"><span>▥</span>Progreso</button><button class="nav" data-tab="profile"><span>♡</span>Perfil</button></nav>
+<div class="toast" id="toast"></div>
+</div>
+<script>
+const data={
+"Lunes":{focus:"Piernas y glúteos",desc:"Fuerza suave para acompañar tus ensayos.",items:[["Sentadillas","2 series · 10 repeticiones","Piernas","https://images.unsplash.com/photo-1566241142559-40e1dab266c6?w=400"],["Puente de glúteos","2 series · 12 repeticiones","Glúteos","https://images.unsplash.com/photo-1518611012118-696072aa579a?w=400"],["Elevación de talones","2 series · 12 repeticiones","Piernas","https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400"]]},
+"Martes":{focus:"Cardio suave",desc:"Movimientos cómodos y baile a tu ritmo.",items:[["Marcha en el lugar","4 minutos","Cardio","https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=400"],["Paso lateral","3 minutos","Cardio","https://images.unsplash.com/photo-1518611012118-696072aa579a?w=400"],["Baile libre","8 minutos","Baile","https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=400"]]},
+"Miércoles":{focus:"Tren superior y abdomen",desc:"Ejercicios de control y estabilidad.",items:[["Flexiones en pared","2 series · 10 repeticiones","Brazos","https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400"],["Bird dog","2 series · 8 por lado","Core","https://images.unsplash.com/photo-1518611012118-696072aa579a?w=400"],["Plancha adaptada","2 series · 15 segundos","Core","https://images.unsplash.com/photo-1566241142559-40e1dab266c6?w=400"]]},
+"Jueves":{focus:"Movilidad y recuperación",desc:"Un día más liviano para recuperarte.",items:[["Estiramiento de piernas","3 minutos","Movilidad","https://images.unsplash.com/photo-1518611012118-696072aa579a?w=400"],["Movilidad de espalda","3 minutos","Movilidad","https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400"],["Movilidad de tobillos","2 minutos","Movilidad","https://images.unsplash.com/photo-1566241142559-40e1dab266c6?w=400"]]},
+"Viernes":{focus:"Rutina general moderada",desc:"Una sesión breve antes del fin de semana.",items:[["Sentadillas","2 series · 10 repeticiones","Piernas","https://images.unsplash.com/photo-1566241142559-40e1dab266c6?w=400"],["Flexiones en pared","2 series · 10 repeticiones","Brazos","https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400"],["Puente de glúteos","2 series · 12 repeticiones","Glúteos","https://images.unsplash.com/photo-1518611012118-696072aa579a?w=400"]]},
+"Sábado":{focus:"Actividad recreativa",desc:"Elegí una actividad que disfrutes o descansá.",items:[["Caminata o baile","15–20 minutos","Actividad","https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=400"]]},
+"Domingo":{focus:"Descanso",desc:"La recuperación también forma parte del entrenamiento.",items:[["Descanso y recuperación","A tu ritmo","Recuperación","https://images.unsplash.com/photo-1518611012118-696072aa579a?w=400"]]}
+};
+const keys=Object.keys(data), daysEl=document.getElementById('days');let selected=new Date().getDay();selected=selected===0?6:selected-1;let chosen=keys[selected];let completed=JSON.parse(localStorage.getItem('md-completed')||'[]');let interval=null,remaining=30;
+const total=keys.reduce((n,k)=>n+data[k].items.length,0);
+function toast(s){let t=document.getElementById('toast');t.textContent=s;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),1800)}
+function renderDays(){daysEl.innerHTML='';keys.forEach((k,i)=>{let b=document.createElement('button');b.className='day'+(k===chosen?' active':'');b.innerHTML=`<b>${['L','M','X','J','V','S','D'][i]}</b>${['Lun','Mar','Mié','Jue','Vie','Sáb','Dom'][i]}<span class="dot" style="visibility:${data[k].items.every(x=>completed.includes(k+'|'+x[0]))?'visible':'hidden'}"></span>`;b.onclick=()=>{chosen=k;render()};daysEl.appendChild(b)})}
+function render(){renderDays();let d=data[chosen];document.getElementById('dayTitle').textContent=d.focus;document.getElementById('dayDesc').textContent=d.desc;document.getElementById('exerciseCount').textContent=d.items.length+' actividades';let list=document.getElementById('exerciseList');list.innerHTML='';d.items.forEach(x=>{let key=chosen+'|'+x[0],is=completed.includes(key);let card=document.createElement('article');card.className='exercise';card.innerHTML=`<img src="${x[3]}" alt="Referencia visual de ${x[0]}" onerror="this.src='icon.svg'"><div class="exercise-info"><h3>${x[0]}</h3><p>${x[2]} · ${x[1]}</p><span class="pill">${is?'COMPLETADO':'A TU RITMO'}</span></div><button class="check ${is?'done':''}" aria-label="Marcar ${x[0]}">${is?'✓':'○'}</button>`;card.querySelector('button').onclick=()=>{completed=is?completed.filter(v=>v!==key):[...completed,key];localStorage.setItem('md-completed',JSON.stringify(completed));render()};list.appendChild(card)});let pct=Math.round(completed.length/total*100);document.getElementById('count').textContent=completed.length;document.getElementById('progressLabel').textContent=pct+'%';document.getElementById('progressBar').style.width=pct+'%';document.getElementById('progressBar2').style.width=pct+'%';document.getElementById('progressBig').textContent=completed.length+' ejercicios';document.getElementById('routineCards').innerHTML=keys.map(k=>`<button class="exercise" style="width:100%;text-align:left;background:white" data-day="${k}"><span style="flex:1"><b>${k}</b><br><small class="muted">${data[k].focus} · ${data[k].items.length} ejercicios</small></span><b>›</b></button>`).join('');document.querySelectorAll('[data-day]').forEach(b=>b.onclick=()=>{chosen=b.dataset.day;showTab('home');render()})}
+function showTab(t){document.querySelectorAll('main section').forEach(s=>s.classList.add('hidden'));document.getElementById(t).classList.remove('hidden');document.querySelectorAll('.nav').forEach(b=>b.classList.toggle('active',b.dataset.tab===t))}
+document.querySelectorAll('.nav').forEach(b=>b.onclick=()=>showTab(b.dataset.tab));
+document.getElementById('timerStart').onclick=()=>{if(interval){clearInterval(interval);interval=null;document.getElementById('timerStart').textContent='Continuar';return}document.getElementById('timerStart').textContent='Pausar';interval=setInterval(()=>{remaining--;document.getElementById('timer').textContent='00:'+String(remaining).padStart(2,'0');if(remaining<=0){clearInterval(interval);interval=null;remaining=30;document.getElementById('timerStart').textContent='Iniciar';document.getElementById('timer').textContent='00:30';toast('¡Terminó el descanso!') }},1000)};
+document.getElementById('timerReset').onclick=()=>{clearInterval(interval);interval=null;remaining=30;document.getElementById('timer').textContent='00:30';document.getElementById('timerStart').textContent='Iniciar'};
+render();
+if('serviceWorker' in navigator && location.protocol.startsWith('http'))window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
+</script>
+</body></html>

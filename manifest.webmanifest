@@ -1,0 +1,17 @@
+{
+  "name": "Move & Dance",
+  "short_name": "Move&Dance",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f7f3",
+  "theme_color": "#172d29",
+  "description": "Tu espacio de entrenamiento, movimiento y comparsa.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
